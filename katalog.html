@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katalog Paket | Jelajah Bandung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="js/tw.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="katalog" class="bg-krem font-sans text-arang antialiased">
+<header id="nav"></header>
+<main>
+<div class="rounded-b-[3rem] bg-hutan px-6 pb-14 pt-32 text-krem lg:rounded-b-[5rem] lg:pb-20"><div class="mx-auto max-w-6xl"><h1 class="font-display text-5xl font-extrabold lg:text-7xl">Katalog paket</h1><p class="mt-4 max-w-xl text-lg text-krem/80">Saring berdasarkan wilayah, kategori, atau durasi.</p></div></div>
+<section class="mx-auto max-w-6xl px-6 py-14">
+  <div class="grid gap-3 rounded-[2rem] bg-white p-4 shadow-xl shadow-hutan/5 md:grid-cols-2 lg:grid-cols-6">
+    <input id="q" aria-label="Cari" class="fld lg:col-span-2" placeholder="Cari paket atau destinasi">
+    <select id="kat" aria-label="Kategori" class="fld"></select><select id="wil" aria-label="Wilayah" class="fld"></select>
+    <select id="dur" aria-label="Durasi" class="fld"><option value="">Semua durasi</option><option value="1">1 hari</option><option value="2">2 hari</option></select>
+    <select id="urut" aria-label="Urutan" class="fld"><option value="">Urutkan</option><option value="asc">Tiket termurah</option><option value="desc">Tiket termahal</option></select>
+  </div>
+  <div id="hasil" class="mt-14 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 lg:[&>*:nth-child(3n+2)]:mt-14"></div>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/akun.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

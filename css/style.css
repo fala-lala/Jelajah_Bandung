@@ -1,0 +1,15 @@
+/* Tampilan utama memakai Tailwind. File ini hanya untuk fokus keyboard, barcode, dan bukti cetak. */
+a:focus-visible,button:focus-visible{outline:3px solid #4FA3C7;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.bc{display:block;width:100%;max-width:360px;height:70px;margin:0 auto .4rem}
+.vl{display:inline-flex;align-items:center;gap:.5rem}
+#cetak{display:none}
+@media print{
+ header,main,footer{display:none!important}
+ #cetak{display:block!important;color:#000}
+ .vch{max-width:640px;margin:0 auto;padding:1.5rem;border:2px solid #000;border-radius:12px;font-family:Figtree,sans-serif}
+ .vch-h{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #999;padding-bottom:.6rem;margin-bottom:1rem;font-size:1.3rem}
+ .vch-kode{text-align:center;margin:1rem 0;display:flex;flex-direction:column;align-items:center}
+ .vch-kode b{font:600 1.1rem "Courier New",monospace;letter-spacing:.3em;margin-top:.2rem}
+ .vch table{width:100%;border-collapse:collapse}.vch th,.vch td{text-align:left;padding:.45rem .3rem;border-bottom:1px solid #ddd;vertical-align:top}.vch th{width:35%}
+}

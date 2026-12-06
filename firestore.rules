@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Pesanan: hanya pemilik yang boleh baca, buat, ubah status bayar, dan batalkan (selama belum dibayar)
+    match /pesanan/{id} {
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.total is number
+        && request.resource.data.status == 'Menunggu pembayaran';
+      allow update: if request.auth != null
+        && resource.data.uid == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'metode', 'dibayarPada']);
+      allow delete: if request.auth != null
+        && resource.data.uid == request.auth.uid
+        && resource.data.status == 'Menunggu pembayaran';
+    }
+
+    // Ulasan: semua orang boleh membaca, hanya pengguna login yang menulis. Satu ulasan per pengguna per paket.
+    match /ulasan/{id} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && id == request.resource.data.paketId + '_' + request.auth.uid
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1 && request.resource.data.rating <= 5
+        && request.resource.data.komentar is string
+        && request.resource.data.komentar.size() <= 500;
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+  }
+}

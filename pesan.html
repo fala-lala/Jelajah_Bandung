@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pemesanan | Jelajah Bandung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="js/tw.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="pesan" class="bg-krem font-sans text-arang antialiased">
+<header id="nav"></header>
+<main>
+<div class="rounded-b-[3rem] bg-hutan px-6 pb-14 pt-32 text-krem lg:rounded-b-[5rem] lg:pb-20"><div class="mx-auto max-w-6xl"><h1 class="font-display text-5xl font-extrabold lg:text-7xl">Pemesanan</h1><p class="mt-4 max-w-xl text-lg text-krem/80">Isi data perjalananmu, totalnya langsung dihitung.</p></div></div>
+<section class="mx-auto grid max-w-6xl gap-10 px-6 py-14 lg:grid-cols-5">
+<form id="form" class="rounded-[2rem] bg-white p-7 shadow-xl shadow-hutan/5 lg:col-span-3 lg:p-10" novalidate>
+  <div class="grid gap-x-5 sm:grid-cols-2">
+    <div><label class="lbl">Paket</label><select name="paket" class="fld"></select></div>
+    <div><label class="lbl">Jenis perjalanan</label><select name="jenis" class="fld"></select></div>
+    <small id="jket" class="text-arang/60 sm:col-span-2"></small>
+    <div><label class="lbl">Kendaraan</label><select name="veh" class="fld"></select></div>
+    <div><label class="lbl">Jumlah peserta</label><input name="orang" type="number" min="1" max="100" class="fld"></div>
+    <div><label class="lbl">Tanggal berangkat</label><input name="tanggal" type="date" class="fld"></div>
+    <div><label class="lbl">Titik jemput</label><select name="titik" class="fld"></select></div>
+    <div id="walamat" class="sm:col-span-2" hidden><label class="lbl">Alamat jemput</label><input name="alamat" class="fld" placeholder="Nama jalan, nomor, patokan"></div>
+    <div><label class="lbl">Nama lengkap</label><input name="nama" class="fld"></div>
+    <div><label class="lbl">Nomor telepon</label><input name="hp" class="fld" placeholder="08xxxxxxxxxx"></div>
+    <div class="sm:col-span-2"><label class="lbl">Email</label><input name="email" type="email" class="fld"></div>
+    <div class="sm:col-span-2"><label class="lbl">Catatan (opsional)</label><textarea name="catatan" rows="3" class="fld"></textarea></div>
+  </div>
+  <button class="btn mt-8">Kirim pesanan</button>
+</form>
+<div id="hasil" class="lg:sticky lg:top-28 lg:col-span-2 lg:self-start"></div>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/akun.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

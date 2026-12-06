@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Jelajah Bandung">
+  <rect width="64" height="64" rx="14" fill="#1F5D50"/>
+  <circle cx="44" cy="19" r="7" fill="#F28C38"/>
+  <path d="M6 46 L24 22 L34 35 L41 27 L58 46 Z" fill="#7DB46C"/>
+  <path d="M24 22 L30 30 L26 29 L22 33 L18 30 Z" fill="#FBF6EC" opacity=".9"/>
+  <path d="M10 58 C22 50 30 56 36 50 S48 46 54 52" fill="none" stroke="#FBF6EC" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 5.5"/>
+</svg>

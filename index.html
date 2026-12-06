@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda | Jelajah Bandung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="js/tw.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index" class="bg-krem font-sans text-arang antialiased">
+<header id="nav"></header>
+<main>
+<section class="relative flex min-h-screen items-end overflow-hidden bg-rimba text-white">
+  <img src="assets/img/ciwidey.jpg" alt="" class="absolute inset-0 size-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-t from-rimba via-rimba/55 to-rimba/25"></div>
+  <div class="relative mx-auto w-full max-w-6xl px-6 pb-44 pt-40">
+    <h1 class="max-w-5xl font-display text-5xl font-extrabold leading-[0.95] sm:text-7xl lg:text-8xl">Pilih paketnya, kendaraannya sudah siap</h1>
+    <p class="mt-6 max-w-xl text-lg text-white/85">Wisata Lembang, Ciwidey, Pangalengan, Padalarang, Cicalengka, Dago, dan kota tua Bandung. Itinerary dan transportasi sudah diatur.</p>
+    <form action="katalog.html" class="mt-8 flex max-w-xl rounded-full bg-white p-1.5 shadow-2xl">
+      <input name="q" aria-label="Cari paket" class="min-w-0 flex-1 bg-transparent px-5 text-arang outline-none placeholder:text-arang/50" placeholder="Cari paket atau destinasi, misalnya Nimo Highland">
+      <button class="btn">Cari paket</button></form>
+  </div>
+  <svg class="absolute bottom-0 h-28 w-full text-krem" viewBox="0 0 1440 140" preserveAspectRatio="none" fill="currentColor" aria-hidden="true"><path d="M0 140V100C120 70 200 20 300 50S480 110 600 70 800 0 960 40 1180 110 1300 70 1400 60 1440 80V140Z"/></svg>
+</section>
+
+<section class="lg:flex lg:min-h-screen lg:items-center bg-krem"><div class="relative mx-auto w-full max-w-6xl px-6 py-20 grid items-center gap-14 lg:grid-cols-12">
+  <div class="lg:col-span-4"><h2 class="font-display text-5xl font-extrabold leading-none lg:text-6xl">Paket populer</h2>
+    <p class="mt-5 text-lg text-arang/75">Tiga paket untuk mulai. Rute, jadwal, dan kendaraannya sudah kami atur.</p>
+    <a class="btn mt-8" href="katalog.html">Lihat semua paket</a></div>
+  <div id="populer" class="grid gap-8 md:grid-cols-3 lg:col-span-8 lg:[&>*:nth-child(2)]:mt-20 lg:[&>*:nth-child(3)]:mt-8"></div>
+</div></section>
+
+<section class="lg:flex lg:min-h-screen lg:items-center relative overflow-hidden bg-hutan text-krem">
+  <div class="absolute -right-40 top-10 size-[32rem] rounded-[45%_55%_60%_40%/50%_45%_55%_50%] bg-teh/15" aria-hidden="true"></div>
+  <div class="relative mx-auto w-full max-w-6xl px-6 py-20 grid gap-12 lg:grid-cols-12 lg:items-center">
+    <div class="lg:col-span-4"><h2 class="font-display text-5xl font-extrabold leading-none lg:text-6xl">Jelajahi per wilayah</h2>
+      <p class="mt-5 text-lg text-krem/80">Pilih daerah yang ingin kamu datangi, paketnya langsung tersaring.</p></div>
+    <div id="wilayah" class="lg:col-span-8"></div></div>
+</section>
+
+<section class="lg:flex lg:min-h-screen lg:items-center relative overflow-hidden bg-senja text-rimba">
+  <div class="absolute -right-24 -top-24 size-96 rounded-full bg-krem/25" aria-hidden="true"></div>
+  <div class="absolute -bottom-40 left-1/4 size-[26rem] rounded-[40%_60%_60%_40%/50%_40%_60%_50%] bg-[#E57A28]" aria-hidden="true"></div>
+  <div class="relative mx-auto w-full max-w-6xl px-6 py-20"><h2 class="max-w-3xl font-display text-5xl font-extrabold leading-[0.95] sm:text-7xl lg:text-8xl">Punya budget tertentu?</h2>
+    <p class="mt-6 max-w-xl text-xl">Isi budget dan jumlah orang, kami tunjukkan paket yang cukup.</p>
+    <form action="rekomendasi.html" class="mt-10 flex max-w-3xl flex-col gap-3 sm:flex-row">
+      <input name="b" type="number" min="0" step="50000" required aria-label="Budget total" placeholder="Budget total, misalnya 3000000" class="fld rounded-full border-0 px-6 py-4 sm:flex-1">
+      <input name="n" type="number" min="1" max="100" required aria-label="Jumlah orang" placeholder="Jumlah orang" class="fld rounded-full border-0 px-6 py-4 sm:w-48">
+      <button class="btn bg-rimba px-8">Cari paket</button></form></div>
+</section>
+
+<section class="lg:flex lg:min-h-screen lg:items-center bg-kabut"><div class="relative mx-auto w-full max-w-6xl px-6 py-20 grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+  <div><h2 class="font-display text-5xl font-extrabold leading-none lg:text-6xl">Jenis perjalanan</h2>
+    <p class="mt-5 text-lg text-arang/75">Pilih yang paling cocok dengan rombonganmu.</p>
+    <div id="jenis" role="tablist" class="mt-8 flex flex-col items-start gap-3"></div></div>
+  <div id="jpanel" aria-live="polite" class="rounded-[4rem_1rem_4rem_1rem] bg-hutan p-8 text-krem lg:min-h-[26rem] lg:p-12"></div>
+</div></section>
+
+<section class="lg:flex lg:min-h-screen lg:items-center bg-white"><div class="relative mx-auto w-full max-w-6xl px-6 py-20">
+  <h2 class="font-display text-5xl font-extrabold leading-none lg:text-6xl">Cara pesan</h2>
+  <div class="relative mt-16">
+    <svg class="absolute left-0 top-0 hidden h-[200px] w-full lg:block" viewBox="0 0 1000 200" preserveAspectRatio="none" fill="none" stroke="#7DB46C" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M125 40C250 40 250 136 375 136S500 40 625 40 750 136 875 136"/></svg>
+    <div class="relative grid gap-12 text-center sm:grid-cols-2 lg:grid-cols-4 lg:[&>*:nth-child(even)]:mt-24">
+      <div><span class="mx-auto grid size-20 place-items-center rounded-full bg-hutan font-display text-3xl font-extrabold text-krem">1</span><h3 class="mt-5 font-display text-2xl font-bold">Pilih paket</h3><p class="mt-2 text-arang/70">Lihat itinerary dan destinasinya.</p></div>
+      <div><span class="mx-auto grid size-20 place-items-center rounded-full bg-senja font-display text-3xl font-extrabold text-white">2</span><h3 class="mt-5 font-display text-2xl font-bold">Pilih kendaraan</h3><p class="mt-2 text-arang/70">Kami hitung unit yang paling hemat untuk rombonganmu.</p></div>
+      <div><span class="mx-auto grid size-20 place-items-center rounded-full bg-langit font-display text-3xl font-extrabold text-white">3</span><h3 class="mt-5 font-display text-2xl font-bold">Isi data</h3><p class="mt-2 text-arang/70">Nama, kontak, tanggal, dan titik jemput.</p></div>
+      <div><span class="mx-auto grid size-20 place-items-center rounded-full bg-teh font-display text-3xl font-extrabold text-white">4</span><h3 class="mt-5 font-display text-2xl font-bold">Cek ringkasan</h3><p class="mt-2 text-arang/70">Total biaya langsung terlihat.</p></div>
+    </div></div>
+</div></section>
+</main>
+<footer id="foot"></footer>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/akun.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
