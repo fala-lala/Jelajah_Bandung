@@ -1,11 +1,10 @@
-
 (function () {
   var NOMOR_ADMIN = "6281312401167";
 
   function buatLinkWA() {
     var h1 = document.querySelector("h1");
     var halaman = (h1 && h1.textContent.trim()) || document.title.split("|")[0].trim();
-    var pesan = 'Halo admin Jelajah Bandung, ada yang ingin saya tanyakan.';
+    var pesan = 'Halo admin Jelajah Bandung, saya sedang melihat halaman "' + halaman + '" dan mau tanya.';
     return "https://api.whatsapp.com/send?phone=" + NOMOR_ADMIN + "&text=" + encodeURIComponent(pesan);
   }
 
