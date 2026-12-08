@@ -42,6 +42,7 @@ function cetak(o) {
       <tr><th>Status</th><td>${esc(o.status)}</td></tr>
       <tr><th>Total biaya</th><td><b>${rp(+o.total)}</b></td></tr>
     </table>
+    <p><small>Dokumen ini hasil simulasi untuk tugas kuliah.</small></p></div>`;
   window.print();
 }
 
